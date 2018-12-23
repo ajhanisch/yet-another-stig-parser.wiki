@@ -10,7 +10,7 @@
 1. template.docx available (in same directory as script in this example)
    1. You can pass template.docx to **yasp** from any directory, simply pass the full path, the template does not have to be within script directory.  
 [[https://github.com/ajhanisch/yet-another-stig-parser/blob/master/img/wiki_poam-generation_assumptions.PNG]]  
-1. Fill out specific template.docx fields manually (organization, POC, section, responsibility) as it relates to your environment). The rest of the fields are populated by **yasp**, don't worry.  
+1. Fill out specific template.docx fields manually (organization, POC, section, and responsibility as they relate to your environment). The rest of the fields are populated by **yasp**, don't worry.  
 [[https://github.com/ajhanisch/yet-another-stig-parser/blob/master/img/wiki_poam-generation_template.PNG]]  
   
 ## Directory-Input  
