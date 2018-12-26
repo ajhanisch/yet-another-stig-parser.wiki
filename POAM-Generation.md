@@ -20,6 +20,8 @@
 [[https://github.com/ajhanisch/yet-another-stig-parser/blob/master/img/wiki_poam-generation_multiple_example.PNG]]  
 ### Created POAM (page 1/2 output shown):  
 [[https://github.com/ajhanisch/yet-another-stig-parser/blob/master/img/wiki_poam-generation_multiple_poam.PNG]]  
+### Created POAMs (partial output shown):  
+[[https://github.com/ajhanisch/yet-another-stig-parser/blob/master/img/wiki_poam-generation_output.PNG]]
   
 ## Single-Input  
 ### Command:  
