@@ -10,7 +10,7 @@ The following will install all required dependencies.
 pip install -r requirements.txt
 ```
 
-Running `python3.6 .\yasp.py -h` will bring up the YASP help menu.
+Running `python3.6 yasp.py -h` will bring up the YASP help menu.
 ```
 usage: yasp.py [-h] [--input [dir | .csv]] [--output {excel}] [--version]
 
@@ -19,12 +19,14 @@ customized output.
 
 optional arguments:
   -h, --help            show this help message and exit
-  --output {excel}      output summary from parsed files.
+  --output {excel}, -o {excel}
+                        output summary from parsed files.
   --version, -v         show program's version number and exit
 
 Required:
   Ensure to use all of these parameters to run [yasp.py] successfully.
 
-  --input [dir | .csv]  Directory that contains the .csv file(s) exported from
+  --input [dir | .csv], -i [dir | .csv]
+                        Directory that contains the .csv file(s) exported from
                         STIG Viewer results or an individual .csv file.
 ```
